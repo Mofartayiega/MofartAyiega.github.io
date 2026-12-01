@@ -48,6 +48,8 @@ in preparation &nbsp;&nbsp;   **Ayiega, Mofart Onyoni**, Leonard, Mwita, & Koen 
 
 ## Refereed conference presentations
 
+2027 &nbsp;&nbsp; **Ayiega, Mofart Onyoni**, & Wagner, Suzanne Evans. Individual speaker patterns in Nairobi Swahili animate agreement. *World Congress of African Linguistics (WOCAL12)*, University of Vienna, Spitalgasse 2, 1090 Vienna, Austria.
+
 2027 &nbsp;&nbsp; Ellie Xia, **Ayiega, Mofart Onyoni**, & Ngonyani, Deo. Pre-initial negation as a realization of focus in Bantu: A movement account.  *Linguistic Society of America (LSA) Annual Meeting*, San Francisco Marriott Marquis, San Francisco.[To be presented January 6-9, 2027]
 
 2026 &nbsp;&nbsp;**Ayiega, Mofart Onyoni**. Semi-reciprocity in Swahili. *8th Annual Academic Conference of the African Graduate Student Association (AGSA)*, Michigan State University, USA. [Poster].
