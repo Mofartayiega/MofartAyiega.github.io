@@ -1,6 +1,7 @@
 
+
 title: "Mofart Ayiega"
-description: "PhD candidate in Linguistics at Michigan State University. Research in Bantu morphosyntax, morphosemantics and variation (Swahili & Other Bantu languages)."
+description: "PhD Candidate in Linguistics at Michigan State University. Research in Bantu morphology, morphosyntax, morphosemantics, and linguistic variation, with a focus on Swahili and other Bantu languages."
 
 theme: minima
 url: "https://mofartayiega.github.io"
@@ -13,10 +14,10 @@ header_pages:
   - teaching.md
   - cv.md
 
-author: "Mofart Ayiega"
 email: "ayiegamo@msu.edu"
 github_username: "MofartAyiega"
 
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+
