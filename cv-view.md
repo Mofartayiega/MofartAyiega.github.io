@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Curriculum Vitae
@@ -8,54 +7,64 @@ permalink: /cv-view/
 # Curriculum Vitae
 
 <p>
-  <a href="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}"
+  <a href="/Mofart_Curriculum_Vitae.pdf"
      download="Mofart_Curriculum_Vitae.pdf">
     Download CV (PDF)
   </a>
 </p>
 
-<div id="pdf-viewer"></div>
+<div id="cv-status">Loading Curriculum Vitae...</div>
+<div id="cv-container"></div>
 
-<script type="module">
-  import * as pdfjsLib from
-    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs';
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 
+<script>
   pdfjsLib.GlobalWorkerOptions.workerSrc =
-    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs';
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
-  const url = "{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}";
-  const viewer = document.getElementById('pdf-viewer');
+  const pdfURL = "/Mofart_Curriculum_Vitae.pdf";
+  const container = document.getElementById("cv-container");
+  const status = document.getElementById("cv-status");
 
-  try {
-    const pdf = await pdfjsLib.getDocument(url).promise;
+  async function displayCV() {
+    try {
+      const pdf = await pdfjsLib.getDocument(pdfURL).promise;
 
-    for (let i = 1; i <= pdf.numPages; i++) {
-      const page = await pdf.getPage(i);
-      const viewport = page.getViewport({ scale: 1.8 });
+      for (let i = 1; i <= pdf.numPages; i++) {
+        const page = await pdf.getPage(i);
+        const viewport = page.getViewport({ scale: 2 });
 
-      const canvas = document.createElement('canvas');
-      const context = canvas.getContext('2d');
+        const canvas = document.createElement("canvas");
+        const context = canvas.getContext("2d");
 
-      canvas.width = viewport.width;
-      canvas.height = viewport.height;
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
 
-      canvas.style.width = '100%';
-      canvas.style.height = 'auto';
-      canvas.style.marginBottom = '20px';
-      canvas.style.border = '1px solid #ddd';
+        canvas.style.display = "block";
+        canvas.style.width = "100%";
+        canvas.style.height = "auto";
+        canvas.style.marginBottom = "20px";
+        canvas.style.border = "1px solid #dddddd";
 
-      viewer.appendChild(canvas);
+        container.appendChild(canvas);
 
-      await page.render({
-        canvasContext: context,
-        viewport: viewport
-      }).promise;
+        await page.render({
+          canvasContext: context,
+          viewport: viewport
+        }).promise;
+      }
+
+      status.style.display = "none";
+
+    } catch (error) {
+      status.textContent = "Unable to display CV. Please try refreshing.";
+      console.error(error);
     }
-  } catch (error) {
-    viewer.textContent =
-      'Unable to display the CV. Please use the download link above.';
   }
+
+  displayCV();
 </script>
+
 
 
 
