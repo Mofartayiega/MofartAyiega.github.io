@@ -8,7 +8,15 @@ permalink: /cv-view/
 # Curriculum Vitae
 
 <p>
-  <a href="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}" target="_blank">
+  <a href="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}"
+     target="_blank" rel="noopener">
+    View CV (PDF)
+  </a>
+
+  &nbsp; | &nbsp;
+
+  <a href="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}"
+     download="Mofart_Curriculum_Vitae.pdf">
     Download CV (PDF)
   </a>
 </p>
@@ -17,6 +25,8 @@ permalink: /cv-view/
   src="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}"
   width="100%"
   height="1100px"
-  style="border: none;">
+  style="border: 1px solid #ddd;"
+  title="Mofart Ayiega - Curriculum Vitae">
 </iframe>
+
 
