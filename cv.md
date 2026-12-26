@@ -1,15 +1,25 @@
 
+
 ---
 layout: default
-title: CV
+title: Curriculum Vitae
 permalink: /cv/
 ---
 
 # Curriculum Vitae
 
-[View Curriculum Vitae]({{ '/cv-view/' | relative_url }})
+<a href="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}"
+   target="_blank" rel="noopener">
+   View CV (PDF)
+</a>
 
-[Download Curriculum Vitae (PDF)]({{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }})
+&nbsp; | &nbsp;
+
+<a href="{{ '/Mofart_Curriculum_Vitae.pdf' | relative_url }}"
+   download="Mofart_Curriculum_Vitae.pdf">
+   Download CV (PDF)
+</a>
+
 
 
 
